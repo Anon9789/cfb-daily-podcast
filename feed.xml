@@ -11,7 +11,17 @@
     <itunes:category text="Sports"><itunes:category text="Football"/></itunes:category>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
-    <lastBuildDate>Sat, 28 Nov 2026 12:59:33 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 13:00:36 GMT</lastBuildDate>
+    <item>
+      <title>Nov 29: Auburn stuns Alabama; Oregon out</title>
+      <description>Rivalry Saturday: Auburn beats Alabama, Washington eliminates Oregon, Indiana and UCLA set for the Big Ten title game, Ohio State routs Michigan, plus a profile of Alex Golesh.</description>
+      <itunes:summary>Rivalry Saturday: Auburn beats Alabama, Washington eliminates Oregon, Indiana and UCLA set for the Big Ten title game, Ohio State routs Michigan, plus a profile of Alex Golesh.</itunes:summary>
+      <enclosure url="https://raw.githubusercontent.com/Anon9789/cfb-daily-podcast/main/episodes/cfb-daily-2026-11-29.mp3" length="1699053" type="audio/mpeg"/>
+      <guid isPermaLink="false">cfb-daily-2026-11-29</guid>
+      <pubDate>Sun, 29 Nov 2026 12:10:00 GMT</pubDate>
+      <itunes:duration>212</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Nov 28: Baylor targets Traylor; Texas, Utah clinch</title>
       <description>Baylor is expected to hire UTSA&#x27;s Jeff Traylor, Texas and Utah lock up title game spots, Joe Moorhead leaves Akron, plus a profile of Traylor.</description>
@@ -140,16 +150,6 @@
       <guid isPermaLink="false">cfb-daily-2026-11-16</guid>
       <pubDate>Mon, 16 Nov 2026 12:10:00 GMT</pubDate>
       <itunes:duration>275</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Nov 15: Manning wins in Death Valley</title>
-      <description>Texas edges LSU, Utah survives Arizona, Clemson falls to Georgia Tech, plus Who to Know: Dabo Swinney.</description>
-      <itunes:summary>Texas edges LSU, Utah survives Arizona, Clemson falls to Georgia Tech, plus Who to Know: Dabo Swinney.</itunes:summary>
-      <enclosure url="https://raw.githubusercontent.com/Anon9789/cfb-daily-podcast/main/episodes/cfb-daily-2026-11-15.mp3" length="1815981" type="audio/mpeg"/>
-      <guid isPermaLink="false">cfb-daily-2026-11-15</guid>
-      <pubDate>Sun, 15 Nov 2026 12:10:00 GMT</pubDate>
-      <itunes:duration>227</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
