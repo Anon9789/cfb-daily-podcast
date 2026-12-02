@@ -11,7 +11,17 @@
     <itunes:category text="Sports"><itunes:category text="Football"/></itunes:category>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
-    <lastBuildDate>Tue, 01 Dec 2026 12:59:56 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 13:02:01 GMT</lastBuildDate>
+    <item>
+      <title>Dec 2: Alabama out of CFP field; Mora fired</title>
+      <description>Alabama falls out of the Playoff field, Colorado State fires Jim Mora, Ron Rivera takes over at Cal, signing-day flips, plus a profile of Rivera.</description>
+      <itunes:summary>Alabama falls out of the Playoff field, Colorado State fires Jim Mora, Ron Rivera takes over at Cal, signing-day flips, plus a profile of Rivera.</itunes:summary>
+      <enclosure url="https://raw.githubusercontent.com/Anon9789/cfb-daily-podcast/main/episodes/cfb-daily-2026-12-02.mp3" length="1602669" type="audio/mpeg"/>
+      <guid isPermaLink="false">cfb-daily-2026-12-02</guid>
+      <pubDate>Wed, 02 Dec 2026 12:10:00 GMT</pubDate>
+      <itunes:duration>200</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Dec 1: Vols lose Brandon; LSU lawyers up</title>
       <description>Tennessee loses QB Faizon Brandon, LSU hires counsel before the SEC vote, Colorado State puts Jim Mora on leave, plus a profile of Shane Beamer.</description>
@@ -140,16 +150,6 @@
       <guid isPermaLink="false">cfb-daily-2026-11-19</guid>
       <pubDate>Thu, 19 Nov 2026 12:10:00 GMT</pubDate>
       <itunes:duration>184</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Nov 18: Texas jumps Notre Dame</title>
-      <description>Texas passes Notre Dame in the CFP rankings, Michigan hires Trev Alberts, Swinney digs in, plus Who to Know: Trev Alberts.</description>
-      <itunes:summary>Texas passes Notre Dame in the CFP rankings, Michigan hires Trev Alberts, Swinney digs in, plus Who to Know: Trev Alberts.</itunes:summary>
-      <enclosure url="https://raw.githubusercontent.com/Anon9789/cfb-daily-podcast/main/episodes/cfb-daily-2026-11-18.mp3" length="1758957" type="audio/mpeg"/>
-      <guid isPermaLink="false">cfb-daily-2026-11-18</guid>
-      <pubDate>Wed, 18 Nov 2026 12:10:00 GMT</pubDate>
-      <itunes:duration>220</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
