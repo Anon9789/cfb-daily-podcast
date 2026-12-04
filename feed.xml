@@ -11,7 +11,17 @@
     <itunes:category text="Sports"><itunes:category text="Football"/></itunes:category>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
-    <lastBuildDate>Thu, 03 Dec 2026 12:57:39 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 12:58:35 GMT</lastBuildDate>
+    <item>
+      <title>Dec 4: LSU stays in SEC; Michigan&#x27;s interim AD</title>
+      <description>LSU and the SEC reach a deal, Michigan names an interim AD to decide Whittingham&#x27;s future, plus a profile of Greg Sankey.</description>
+      <itunes:summary>LSU and the SEC reach a deal, Michigan names an interim AD to decide Whittingham&#x27;s future, plus a profile of Greg Sankey.</itunes:summary>
+      <enclosure url="https://raw.githubusercontent.com/Anon9789/cfb-daily-podcast/main/episodes/cfb-daily-2026-12-04.mp3" length="1519725" type="audio/mpeg"/>
+      <guid isPermaLink="false">cfb-daily-2026-12-04</guid>
+      <pubDate>Fri, 04 Dec 2026 12:10:00 GMT</pubDate>
+      <itunes:duration>190</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Dec 3: SEC delays LSU vote; Miami&#x27;s No. 1 class</title>
       <description>The SEC postpones its LSU vote, Miami signs the top recruiting class, Maryland hires Lance Taylor, plus a profile of Taylor.</description>
@@ -140,16 +150,6 @@
       <guid isPermaLink="false">cfb-daily-2026-11-21</guid>
       <pubDate>Sat, 21 Nov 2026 12:10:00 GMT</pubDate>
       <itunes:duration>188</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Nov 20: Agents blast SEC contracts</title>
-      <description>Agents push back on the SEC&#x27;s uniform player contracts, JMU joins the American early, Kiffin returns to Knoxville, plus Who to Know: Josh Heupel.</description>
-      <itunes:summary>Agents push back on the SEC&#x27;s uniform player contracts, JMU joins the American early, Kiffin returns to Knoxville, plus Who to Know: Josh Heupel.</itunes:summary>
-      <enclosure url="https://raw.githubusercontent.com/Anon9789/cfb-daily-podcast/main/episodes/cfb-daily-2026-11-20.mp3" length="1549485" type="audio/mpeg"/>
-      <guid isPermaLink="false">cfb-daily-2026-11-20</guid>
-      <pubDate>Fri, 20 Nov 2026 12:10:00 GMT</pubDate>
-      <itunes:duration>194</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
