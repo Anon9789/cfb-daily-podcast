@@ -11,7 +11,17 @@
     <itunes:category text="Sports"><itunes:category text="Football"/></itunes:category>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
-    <lastBuildDate>Sat, 05 Dec 2026 12:59:24 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 12:58:50 GMT</lastBuildDate>
+    <item>
+      <title>Dec 6: Wake wins ACC; Georgia three-peats</title>
+      <description>Wake Forest beats Miami for the ACC title, Georgia and Indiana repeat as champions, plus a profile of Jake Dickert.</description>
+      <itunes:summary>Wake Forest beats Miami for the ACC title, Georgia and Indiana repeat as champions, plus a profile of Jake Dickert.</itunes:summary>
+      <enclosure url="https://raw.githubusercontent.com/Anon9789/cfb-daily-podcast/main/episodes/cfb-daily-2026-12-06.mp3" length="1421613" type="audio/mpeg"/>
+      <guid isPermaLink="false">cfb-daily-2026-12-06</guid>
+      <pubDate>Sun, 06 Dec 2026 12:10:00 GMT</pubDate>
+      <itunes:duration>178</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Dec 5: Utah&#x27;s comeback; Kelly back to Oregon</title>
       <description>Utah rallies to win the Big 12, Boise State and New Mexico win titles, Chip Kelly returns to Oregon, plus a profile of Kelly.</description>
@@ -140,16 +150,6 @@
       <guid isPermaLink="false">cfb-daily-2026-11-23</guid>
       <pubDate>Mon, 23 Nov 2026 12:10:00 GMT</pubDate>
       <itunes:duration>249</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Nov 22: Big Ten chaos</title>
-      <description>UCLA, Indiana and Ohio State all lose, Georgia, Miami and Utah clinch title-game spots, plus Who to Know: Matt Rhule.</description>
-      <itunes:summary>UCLA, Indiana and Ohio State all lose, Georgia, Miami and Utah clinch title-game spots, plus Who to Know: Matt Rhule.</itunes:summary>
-      <enclosure url="https://raw.githubusercontent.com/Anon9789/cfb-daily-podcast/main/episodes/cfb-daily-2026-11-22.mp3" length="1683501" type="audio/mpeg"/>
-      <guid isPermaLink="false">cfb-daily-2026-11-22</guid>
-      <pubDate>Sun, 22 Nov 2026 12:10:00 GMT</pubDate>
-      <itunes:duration>210</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
