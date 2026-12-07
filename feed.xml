@@ -11,7 +11,17 @@
     <itunes:category text="Sports"><itunes:category text="Football"/></itunes:category>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
-    <lastBuildDate>Sun, 06 Dec 2026 12:58:50 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 13:03:06 GMT</lastBuildDate>
+    <item>
+      <title>Dec 7: Bracket set; Michigan fires Whittingham</title>
+      <description>Weekend recap, the full Playoff bracket and dates, the seeding backlash, Michigan&#x27;s coaching search, plus a profile of CFP chair Hunter Yurachek.</description>
+      <itunes:summary>Weekend recap, the full Playoff bracket and dates, the seeding backlash, Michigan&#x27;s coaching search, plus a profile of CFP chair Hunter Yurachek.</itunes:summary>
+      <enclosure url="https://raw.githubusercontent.com/Anon9789/cfb-daily-podcast/main/episodes/cfb-daily-2026-12-07.mp3" length="2919021" type="audio/mpeg"/>
+      <guid isPermaLink="false">cfb-daily-2026-12-07</guid>
+      <pubDate>Mon, 07 Dec 2026 12:10:00 GMT</pubDate>
+      <itunes:duration>365</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Dec 6: Wake wins ACC; Georgia three-peats</title>
       <description>Wake Forest beats Miami for the ACC title, Georgia and Indiana repeat as champions, plus a profile of Jake Dickert.</description>
@@ -140,16 +150,6 @@
       <guid isPermaLink="false">cfb-daily-2026-11-24</guid>
       <pubDate>Tue, 24 Nov 2026 12:10:00 GMT</pubDate>
       <itunes:duration>171</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Nov 23: Michigan beats UCLA</title>
-      <description>Inside Michigan&#x27;s triple-overtime upset of UCLA, TCU fires Sonny Dykes, FSU eyes Glenn Schumann, plus Who to Know: Sonny Dykes.</description>
-      <itunes:summary>Inside Michigan&#x27;s triple-overtime upset of UCLA, TCU fires Sonny Dykes, FSU eyes Glenn Schumann, plus Who to Know: Sonny Dykes.</itunes:summary>
-      <enclosure url="https://raw.githubusercontent.com/Anon9789/cfb-daily-podcast/main/episodes/cfb-daily-2026-11-23.mp3" length="1992237" type="audio/mpeg"/>
-      <guid isPermaLink="false">cfb-daily-2026-11-23</guid>
-      <pubDate>Mon, 23 Nov 2026 12:10:00 GMT</pubDate>
-      <itunes:duration>249</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
