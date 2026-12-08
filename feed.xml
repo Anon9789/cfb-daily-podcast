@@ -11,7 +11,17 @@
     <itunes:category text="Sports"><itunes:category text="Football"/></itunes:category>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
-    <lastBuildDate>Mon, 07 Dec 2026 13:03:06 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 13:00:29 GMT</lastBuildDate>
+    <item>
+      <title>Dec 8: DeBoer stays; Heisman finalists</title>
+      <description>DeBoer stays at Alabama and fires Ryan Grubb, the Heisman finalists are named, Colorado State releases its Mora files, plus a profile of Devon Dampier.</description>
+      <itunes:summary>DeBoer stays at Alabama and fires Ryan Grubb, the Heisman finalists are named, Colorado State releases its Mora files, plus a profile of Devon Dampier.</itunes:summary>
+      <enclosure url="https://raw.githubusercontent.com/Anon9789/cfb-daily-podcast/main/episodes/cfb-daily-2026-12-08.mp3" length="2218605" type="audio/mpeg"/>
+      <guid isPermaLink="false">cfb-daily-2026-12-08</guid>
+      <pubDate>Tue, 08 Dec 2026 12:10:00 GMT</pubDate>
+      <itunes:duration>277</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Dec 7: Bracket set; Michigan fires Whittingham</title>
       <description>Weekend recap, the full Playoff bracket and dates, the seeding backlash, Michigan&#x27;s coaching search, plus a profile of CFP chair Hunter Yurachek.</description>
@@ -140,16 +150,6 @@
       <guid isPermaLink="false">cfb-daily-2026-11-25</guid>
       <pubDate>Wed, 25 Nov 2026 12:10:00 GMT</pubDate>
       <itunes:duration>203</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Nov 24: SEC eyes LSU expulsion vote</title>
-      <description>The SEC schedules a vote on expelling LSU, Florida State hires Glenn Schumann, Aiden Flora stays at Iowa State, plus Who to Know: Glenn Schumann.</description>
-      <itunes:summary>The SEC schedules a vote on expelling LSU, Florida State hires Glenn Schumann, Aiden Flora stays at Iowa State, plus Who to Know: Glenn Schumann.</itunes:summary>
-      <enclosure url="https://raw.githubusercontent.com/Anon9789/cfb-daily-podcast/main/episodes/cfb-daily-2026-11-24.mp3" length="1370157" type="audio/mpeg"/>
-      <guid isPermaLink="false">cfb-daily-2026-11-24</guid>
-      <pubDate>Tue, 24 Nov 2026 12:10:00 GMT</pubDate>
-      <itunes:duration>171</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
