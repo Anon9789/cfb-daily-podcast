@@ -11,7 +11,17 @@
     <itunes:category text="Sports"><itunes:category text="Football"/></itunes:category>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
-    <lastBuildDate>Tue, 08 Dec 2026 13:00:29 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 13:00:14 GMT</lastBuildDate>
+    <item>
+      <title>Dec 9: Michigan calls Dickert; Manning&#x27;s sling</title>
+      <description>Michigan talks with Wake Forest&#x27;s Jake Dickert, Arch Manning&#x27;s sling, a UNC lawsuit, the Playoff path, plus a profile of Darian Mensah.</description>
+      <itunes:summary>Michigan talks with Wake Forest&#x27;s Jake Dickert, Arch Manning&#x27;s sling, a UNC lawsuit, the Playoff path, plus a profile of Darian Mensah.</itunes:summary>
+      <enclosure url="https://raw.githubusercontent.com/Anon9789/cfb-daily-podcast/main/episodes/cfb-daily-2026-12-09.mp3" length="2191533" type="audio/mpeg"/>
+      <guid isPermaLink="false">cfb-daily-2026-12-09</guid>
+      <pubDate>Wed, 09 Dec 2026 12:10:00 GMT</pubDate>
+      <itunes:duration>274</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Dec 8: DeBoer stays; Heisman finalists</title>
       <description>DeBoer stays at Alabama and fires Ryan Grubb, the Heisman finalists are named, Colorado State releases its Mora files, plus a profile of Devon Dampier.</description>
@@ -140,16 +150,6 @@
       <guid isPermaLink="false">cfb-daily-2026-11-26</guid>
       <pubDate>Thu, 26 Nov 2026 12:10:00 GMT</pubDate>
       <itunes:duration>166</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Nov 25: Michigan reverses on Alberts</title>
-      <description>Michigan backs out of its Trev Alberts deal, Indiana falls out of the CFP field, LSU fights the SEC, plus Who to Know: Deion Sanders.</description>
-      <itunes:summary>Michigan backs out of its Trev Alberts deal, Indiana falls out of the CFP field, LSU fights the SEC, plus Who to Know: Deion Sanders.</itunes:summary>
-      <enclosure url="https://raw.githubusercontent.com/Anon9789/cfb-daily-podcast/main/episodes/cfb-daily-2026-11-25.mp3" length="1625517" type="audio/mpeg"/>
-      <guid isPermaLink="false">cfb-daily-2026-11-25</guid>
-      <pubDate>Wed, 25 Nov 2026 12:10:00 GMT</pubDate>
-      <itunes:duration>203</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
