@@ -11,7 +11,17 @@
     <itunes:category text="Sports"><itunes:category text="Football"/></itunes:category>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
-    <lastBuildDate>Wed, 09 Dec 2026 13:00:14 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 13:38:30 GMT</lastBuildDate>
+    <item>
+      <title>Dec 10: Dickert, Michigan and Wake; CSU review</title>
+      <description>Dickert tells Wake about Michigan, a damning review at Colorado State, the college sports bill hits the House floor, plus a profile of Chris Weinke.</description>
+      <itunes:summary>Dickert tells Wake about Michigan, a damning review at Colorado State, the college sports bill hits the House floor, plus a profile of Chris Weinke.</itunes:summary>
+      <enclosure url="https://raw.githubusercontent.com/Anon9789/cfb-daily-podcast/main/episodes/cfb-daily-2026-12-10.mp3" length="2138925" type="audio/mpeg"/>
+      <guid isPermaLink="false">cfb-daily-2026-12-10</guid>
+      <pubDate>Thu, 10 Dec 2026 12:10:00 GMT</pubDate>
+      <itunes:duration>267</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Dec 9: Michigan calls Dickert; Manning&#x27;s sling</title>
       <description>Michigan talks with Wake Forest&#x27;s Jake Dickert, Arch Manning&#x27;s sling, a UNC lawsuit, the Playoff path, plus a profile of Darian Mensah.</description>
@@ -140,16 +150,6 @@
       <guid isPermaLink="false">cfb-daily-2026-11-27</guid>
       <pubDate>Fri, 27 Nov 2026 12:10:00 GMT</pubDate>
       <itunes:duration>190</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Nov 26: Judge rebuffs SEC; Morris extended</title>
-      <description>A judge denies the SEC&#x27;s LSU request, Oklahoma State extends Eric Morris, the MAC admits a replay error, plus a profile of Morris.</description>
-      <itunes:summary>A judge denies the SEC&#x27;s LSU request, Oklahoma State extends Eric Morris, the MAC admits a replay error, plus a profile of Morris.</itunes:summary>
-      <enclosure url="https://raw.githubusercontent.com/Anon9789/cfb-daily-podcast/main/episodes/cfb-daily-2026-11-26.mp3" length="1326381" type="audio/mpeg"/>
-      <guid isPermaLink="false">cfb-daily-2026-11-26</guid>
-      <pubDate>Thu, 26 Nov 2026 12:10:00 GMT</pubDate>
-      <itunes:duration>166</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
