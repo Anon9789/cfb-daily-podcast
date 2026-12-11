@@ -11,7 +11,17 @@
     <itunes:category text="Sports"><itunes:category text="Football"/></itunes:category>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
-    <lastBuildDate>Thu, 10 Dec 2026 13:38:30 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 12:59:36 GMT</lastBuildDate>
+    <item>
+      <title>Dec 11: Dickert to Michigan; PCSA fails</title>
+      <description>Jake Dickert takes the Michigan job but stays with Wake for the Playoff, the House sinks the college sports bill, QBs hit the portal, plus a profile of Gio Lopez.</description>
+      <itunes:summary>Jake Dickert takes the Michigan job but stays with Wake for the Playoff, the House sinks the college sports bill, QBs hit the portal, plus a profile of Gio Lopez.</itunes:summary>
+      <enclosure url="https://raw.githubusercontent.com/Anon9789/cfb-daily-podcast/main/episodes/cfb-daily-2026-12-11.mp3" length="2075565" type="audio/mpeg"/>
+      <guid isPermaLink="false">cfb-daily-2026-12-11</guid>
+      <pubDate>Fri, 11 Dec 2026 12:10:00 GMT</pubDate>
+      <itunes:duration>259</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Dec 10: Dickert, Michigan and Wake; CSU review</title>
       <description>Dickert tells Wake about Michigan, a damning review at Colorado State, the college sports bill hits the House floor, plus a profile of Chris Weinke.</description>
@@ -140,16 +150,6 @@
       <guid isPermaLink="false">cfb-daily-2026-11-28</guid>
       <pubDate>Sat, 28 Nov 2026 12:10:00 GMT</pubDate>
       <itunes:duration>216</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Nov 27: Texas Tech clinches; Miami flips Jacobs</title>
-      <description>Texas Tech clinches a Big 12 title game spot, Miami flips five-star D.J. Jacobs from Ohio State, the Pac-12&#x27;s Boise State plan, plus a profile of Joey McGuire.</description>
-      <itunes:summary>Texas Tech clinches a Big 12 title game spot, Miami flips five-star D.J. Jacobs from Ohio State, the Pac-12&#x27;s Boise State plan, plus a profile of Joey McGuire.</itunes:summary>
-      <enclosure url="https://raw.githubusercontent.com/Anon9789/cfb-daily-podcast/main/episodes/cfb-daily-2026-11-27.mp3" length="1518765" type="audio/mpeg"/>
-      <guid isPermaLink="false">cfb-daily-2026-11-27</guid>
-      <pubDate>Fri, 27 Nov 2026 12:10:00 GMT</pubDate>
-      <itunes:duration>190</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
