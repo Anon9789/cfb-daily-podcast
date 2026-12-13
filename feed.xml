@@ -11,7 +11,17 @@
     <itunes:category text="Sports"><itunes:category text="Football"/></itunes:category>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
-    <lastBuildDate>Sat, 12 Dec 2026 13:00:03 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 13:00:50 GMT</lastBuildDate>
+    <item>
+      <title>Dec 13: Jeremiah Smith wins the Heisman</title>
+      <description>Smith wins the Heisman, Brian Kelly to Western Michigan, Army beats Navy, and a profile of Brian Kelly.</description>
+      <itunes:summary>Smith wins the Heisman, Brian Kelly to Western Michigan, Army beats Navy, and a profile of Brian Kelly.</itunes:summary>
+      <enclosure url="https://raw.githubusercontent.com/Anon9789/cfb-daily-podcast/main/episodes/cfb-daily-2026-12-13.mp3" length="1892973" type="audio/mpeg"/>
+      <guid isPermaLink="false">cfb-daily-2026-12-13</guid>
+      <pubDate>Sun, 13 Dec 2026 12:10:00 GMT</pubDate>
+      <itunes:duration>237</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Dec 12: Wake benches Dickert; Heisman night</title>
       <description>Wake Forest won&#x27;t let Jake Dickert coach in the Playoff, Jeremiah Smith sweeps the awards, Alabama hires Charlie Weis Jr., plus a profile of Weis.</description>
@@ -140,16 +150,6 @@
       <guid isPermaLink="false">cfb-daily-2026-11-30</guid>
       <pubDate>Mon, 30 Nov 2026 12:10:00 GMT</pubDate>
       <itunes:duration>264</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Nov 29: Auburn stuns Alabama; Oregon out</title>
-      <description>Rivalry Saturday: Auburn beats Alabama, Washington eliminates Oregon, Indiana and UCLA set for the Big Ten title game, Ohio State routs Michigan, plus a profile of Alex Golesh.</description>
-      <itunes:summary>Rivalry Saturday: Auburn beats Alabama, Washington eliminates Oregon, Indiana and UCLA set for the Big Ten title game, Ohio State routs Michigan, plus a profile of Alex Golesh.</itunes:summary>
-      <enclosure url="https://raw.githubusercontent.com/Anon9789/cfb-daily-podcast/main/episodes/cfb-daily-2026-11-29.mp3" length="1699053" type="audio/mpeg"/>
-      <guid isPermaLink="false">cfb-daily-2026-11-29</guid>
-      <pubDate>Sun, 29 Nov 2026 12:10:00 GMT</pubDate>
-      <itunes:duration>212</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
