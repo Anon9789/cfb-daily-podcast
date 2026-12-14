@@ -11,7 +11,17 @@
     <itunes:category text="Sports"><itunes:category text="Football"/></itunes:category>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
-    <lastBuildDate>Sun, 13 Dec 2026 13:00:50 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 13:22:36 GMT</lastBuildDate>
+    <item>
+      <title>Dec 14: Army beats Navy</title>
+      <description>Army edges Navy, Julian Sayin returns to Ohio State, Avery Johnson enters the portal, Colorado State hires Brent Vigen, and a profile of Sayin.</description>
+      <itunes:summary>Army edges Navy, Julian Sayin returns to Ohio State, Avery Johnson enters the portal, Colorado State hires Brent Vigen, and a profile of Sayin.</itunes:summary>
+      <enclosure url="https://raw.githubusercontent.com/Anon9789/cfb-daily-podcast/main/episodes/cfb-daily-2026-12-14.mp3" length="2577069" type="audio/mpeg"/>
+      <guid isPermaLink="false">cfb-daily-2026-12-14</guid>
+      <pubDate>Mon, 14 Dec 2026 12:10:00 GMT</pubDate>
+      <itunes:duration>322</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Dec 13: Jeremiah Smith wins the Heisman</title>
       <description>Smith wins the Heisman, Brian Kelly to Western Michigan, Army beats Navy, and a profile of Brian Kelly.</description>
@@ -140,16 +150,6 @@
       <guid isPermaLink="false">cfb-daily-2026-12-01</guid>
       <pubDate>Tue, 01 Dec 2026 12:10:00 GMT</pubDate>
       <itunes:duration>220</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Nov 30: Auburn beats Alabama; carousel Sunday</title>
-      <description>How Auburn stunned Alabama, Saturday&#x27;s upsets, Cal and Cincinnati make coaching changes, USC keeps Riley, plus a profile of Jim Tressel.</description>
-      <itunes:summary>How Auburn stunned Alabama, Saturday&#x27;s upsets, Cal and Cincinnati make coaching changes, USC keeps Riley, plus a profile of Jim Tressel.</itunes:summary>
-      <enclosure url="https://raw.githubusercontent.com/Anon9789/cfb-daily-podcast/main/episodes/cfb-daily-2026-11-30.mp3" length="2108397" type="audio/mpeg"/>
-      <guid isPermaLink="false">cfb-daily-2026-11-30</guid>
-      <pubDate>Mon, 30 Nov 2026 12:10:00 GMT</pubDate>
-      <itunes:duration>264</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
