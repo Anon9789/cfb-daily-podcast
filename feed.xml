@@ -11,7 +11,17 @@
     <itunes:category text="Sports"><itunes:category text="Football"/></itunes:category>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
-    <lastBuildDate>Mon, 14 Dec 2026 13:22:36 GMT</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 13:02:15 GMT</lastBuildDate>
+    <item>
+      <title>Dec 15: Dante Moore returns to Oregon</title>
+      <description>Dante Moore returns to Oregon, Ohio State closes in on Blake Baker, Wake Forest assistants head to Ann Arbor, and a profile of Moore.</description>
+      <itunes:summary>Dante Moore returns to Oregon, Ohio State closes in on Blake Baker, Wake Forest assistants head to Ann Arbor, and a profile of Moore.</itunes:summary>
+      <enclosure url="https://raw.githubusercontent.com/Anon9789/cfb-daily-podcast/main/episodes/cfb-daily-2026-12-15.mp3" length="2295213" type="audio/mpeg"/>
+      <guid isPermaLink="false">cfb-daily-2026-12-15</guid>
+      <pubDate>Tue, 15 Dec 2026 12:10:00 GMT</pubDate>
+      <itunes:duration>287</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Dec 14: Army beats Navy</title>
       <description>Army edges Navy, Julian Sayin returns to Ohio State, Avery Johnson enters the portal, Colorado State hires Brent Vigen, and a profile of Sayin.</description>
@@ -140,16 +150,6 @@
       <guid isPermaLink="false">cfb-daily-2026-12-02</guid>
       <pubDate>Wed, 02 Dec 2026 12:10:00 GMT</pubDate>
       <itunes:duration>200</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Dec 1: Vols lose Brandon; LSU lawyers up</title>
-      <description>Tennessee loses QB Faizon Brandon, LSU hires counsel before the SEC vote, Colorado State puts Jim Mora on leave, plus a profile of Shane Beamer.</description>
-      <itunes:summary>Tennessee loses QB Faizon Brandon, LSU hires counsel before the SEC vote, Colorado State puts Jim Mora on leave, plus a profile of Shane Beamer.</itunes:summary>
-      <enclosure url="https://raw.githubusercontent.com/Anon9789/cfb-daily-podcast/main/episodes/cfb-daily-2026-12-01.mp3" length="1756845" type="audio/mpeg"/>
-      <guid isPermaLink="false">cfb-daily-2026-12-01</guid>
-      <pubDate>Tue, 01 Dec 2026 12:10:00 GMT</pubDate>
-      <itunes:duration>220</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
