@@ -11,7 +11,17 @@
     <itunes:category text="Sports"><itunes:category text="Football"/></itunes:category>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
-    <lastBuildDate>Wed, 16 Dec 2026 13:03:44 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 13:00:04 GMT</lastBuildDate>
+    <item>
+      <title>Dec 17: CFP warns Texas Tech of a forfeit</title>
+      <description>The CFP warns Texas Tech of a forfeit over Thomas Castellanos, Devon Dampier returns to Utah, Joe Judge becomes LSU&#x27;s OC, and a profile of Judge.</description>
+      <itunes:summary>The CFP warns Texas Tech of a forfeit over Thomas Castellanos, Devon Dampier returns to Utah, Joe Judge becomes LSU&#x27;s OC, and a profile of Judge.</itunes:summary>
+      <enclosure url="https://raw.githubusercontent.com/Anon9789/cfb-daily-podcast/main/episodes/cfb-daily-2026-12-17.mp3" length="2297517" type="audio/mpeg"/>
+      <guid isPermaLink="false">cfb-daily-2026-12-17</guid>
+      <pubDate>Thu, 17 Dec 2026 12:10:00 GMT</pubDate>
+      <itunes:duration>287</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Dec 16: Texas Tech QB ruled ineligible</title>
       <description>Texas Tech&#x27;s Thomas Castellanos ruled ineligible, the House passes the Protect College Sports Act, a lawsuit against Michigan, and a profile of Castellanos.</description>
@@ -140,16 +150,6 @@
       <guid isPermaLink="false">cfb-daily-2026-12-04</guid>
       <pubDate>Fri, 04 Dec 2026 12:10:00 GMT</pubDate>
       <itunes:duration>190</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Dec 3: SEC delays LSU vote; Miami&#x27;s No. 1 class</title>
-      <description>The SEC postpones its LSU vote, Miami signs the top recruiting class, Maryland hires Lance Taylor, plus a profile of Taylor.</description>
-      <itunes:summary>The SEC postpones its LSU vote, Miami signs the top recruiting class, Maryland hires Lance Taylor, plus a profile of Taylor.</itunes:summary>
-      <enclosure url="https://raw.githubusercontent.com/Anon9789/cfb-daily-podcast/main/episodes/cfb-daily-2026-12-03.mp3" length="1558701" type="audio/mpeg"/>
-      <guid isPermaLink="false">cfb-daily-2026-12-03</guid>
-      <pubDate>Thu, 03 Dec 2026 12:10:00 GMT</pubDate>
-      <itunes:duration>195</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
