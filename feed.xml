@@ -11,7 +11,17 @@
     <itunes:category text="Sports"><itunes:category text="Football"/></itunes:category>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
-    <lastBuildDate>Thu, 17 Dec 2026 13:00:04 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 13:02:09 GMT</lastBuildDate>
+    <item>
+      <title>Dec 18: Castellanos cleared to play</title>
+      <description>Castellanos wins a court order to play in the CFP, Dickert&#x27;s Michigan debut, two top QBs stay put, and Iowa&#x27;s Kirk Ferentz.</description>
+      <itunes:summary>Castellanos wins a court order to play in the CFP, Dickert&#x27;s Michigan debut, two top QBs stay put, and Iowa&#x27;s Kirk Ferentz.</itunes:summary>
+      <enclosure url="https://raw.githubusercontent.com/Anon9789/cfb-daily-podcast/main/episodes/cfb-daily-2026-12-18.mp3" length="1897389" type="audio/mpeg"/>
+      <guid isPermaLink="false">cfb-daily-2026-12-18</guid>
+      <pubDate>Fri, 18 Dec 2026 12:10:00 GMT</pubDate>
+      <itunes:duration>237</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Dec 17: CFP warns Texas Tech of a forfeit</title>
       <description>The CFP warns Texas Tech of a forfeit over Thomas Castellanos, Devon Dampier returns to Utah, Joe Judge becomes LSU&#x27;s OC, and a profile of Judge.</description>
@@ -140,16 +150,6 @@
       <guid isPermaLink="false">cfb-daily-2026-12-05</guid>
       <pubDate>Sat, 05 Dec 2026 12:10:00 GMT</pubDate>
       <itunes:duration>192</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Dec 4: LSU stays in SEC; Michigan&#x27;s interim AD</title>
-      <description>LSU and the SEC reach a deal, Michigan names an interim AD to decide Whittingham&#x27;s future, plus a profile of Greg Sankey.</description>
-      <itunes:summary>LSU and the SEC reach a deal, Michigan names an interim AD to decide Whittingham&#x27;s future, plus a profile of Greg Sankey.</itunes:summary>
-      <enclosure url="https://raw.githubusercontent.com/Anon9789/cfb-daily-podcast/main/episodes/cfb-daily-2026-12-04.mp3" length="1519725" type="audio/mpeg"/>
-      <guid isPermaLink="false">cfb-daily-2026-12-04</guid>
-      <pubDate>Fri, 04 Dec 2026 12:10:00 GMT</pubDate>
-      <itunes:duration>190</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
