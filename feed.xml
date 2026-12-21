@@ -11,7 +11,17 @@
     <itunes:category text="Sports"><itunes:category text="Football"/></itunes:category>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
-    <lastBuildDate>Sun, 20 Dec 2026 12:59:25 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 13:02:45 GMT</lastBuildDate>
+    <item>
+      <title>Dec 21: Miami beats Texas Tech</title>
+      <description>Weekend recap of Miami&#x27;s double-overtime escape, Arch Manning&#x27;s uncertain future, the Kiffin work-culture debate, quarterfinal lines, and Wake Forest&#x27;s Matt Entz.</description>
+      <itunes:summary>Weekend recap of Miami&#x27;s double-overtime escape, Arch Manning&#x27;s uncertain future, the Kiffin work-culture debate, quarterfinal lines, and Wake Forest&#x27;s Matt Entz.</itunes:summary>
+      <enclosure url="https://raw.githubusercontent.com/Anon9789/cfb-daily-podcast/main/episodes/cfb-daily-2026-12-21.mp3" length="2539245" type="audio/mpeg"/>
+      <guid isPermaLink="false">cfb-daily-2026-12-21</guid>
+      <pubDate>Mon, 21 Dec 2026 12:10:00 GMT</pubDate>
+      <itunes:duration>317</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Dec 20: Miami survives Texas Tech</title>
       <description>Miami, Iowa and Texas advance, the quarterfinals are set, Congress passes the Protect College Sports Act, and Texas coach Steve Sarkisian.</description>
@@ -140,16 +150,6 @@
       <guid isPermaLink="false">cfb-daily-2026-12-08</guid>
       <pubDate>Tue, 08 Dec 2026 12:10:00 GMT</pubDate>
       <itunes:duration>277</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Dec 7: Bracket set; Michigan fires Whittingham</title>
-      <description>Weekend recap, the full Playoff bracket and dates, the seeding backlash, Michigan&#x27;s coaching search, plus a profile of CFP chair Hunter Yurachek.</description>
-      <itunes:summary>Weekend recap, the full Playoff bracket and dates, the seeding backlash, Michigan&#x27;s coaching search, plus a profile of CFP chair Hunter Yurachek.</itunes:summary>
-      <enclosure url="https://raw.githubusercontent.com/Anon9789/cfb-daily-podcast/main/episodes/cfb-daily-2026-12-07.mp3" length="2919021" type="audio/mpeg"/>
-      <guid isPermaLink="false">cfb-daily-2026-12-07</guid>
-      <pubDate>Mon, 07 Dec 2026 12:10:00 GMT</pubDate>
-      <itunes:duration>365</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
