@@ -11,7 +11,17 @@
     <itunes:category text="Sports"><itunes:category text="Football"/></itunes:category>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
-    <lastBuildDate>Fri, 25 Dec 2026 13:04:44 GMT</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 13:07:47 GMT</lastBuildDate>
+    <item>
+      <title>Dec 26: Should the Playoff move faster?</title>
+      <description>Dan Orlovsky backs a faster CFP schedule, Dabo Swinney calls out tampering, and bowl crowds shrink.</description>
+      <itunes:summary>Dan Orlovsky backs a faster CFP schedule, Dabo Swinney calls out tampering, and bowl crowds shrink.</itunes:summary>
+      <enclosure url="https://raw.githubusercontent.com/Anon9789/cfb-daily-podcast/main/episodes/cfb-daily-2026-12-26.mp3" length="2293293" type="audio/mpeg"/>
+      <guid isPermaLink="false">cfb-daily-2026-12-26</guid>
+      <pubDate>Sat, 26 Dec 2026 12:10:00 GMT</pubDate>
+      <itunes:duration>287</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Dec 25: Will Belichick get the mayo bath?</title>
       <description>Belichick faces Bielema and a possible mayo bath, Alabama CB Dijon Lee Jr. heads for the portal, and Dan Mullen criticizes the CFP committee.</description>
@@ -140,16 +150,6 @@
       <guid isPermaLink="false">cfb-daily-2026-12-13</guid>
       <pubDate>Sun, 13 Dec 2026 12:10:00 GMT</pubDate>
       <itunes:duration>237</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Dec 12: Wake benches Dickert; Heisman night</title>
-      <description>Wake Forest won&#x27;t let Jake Dickert coach in the Playoff, Jeremiah Smith sweeps the awards, Alabama hires Charlie Weis Jr., plus a profile of Weis.</description>
-      <itunes:summary>Wake Forest won&#x27;t let Jake Dickert coach in the Playoff, Jeremiah Smith sweeps the awards, Alabama hires Charlie Weis Jr., plus a profile of Weis.</itunes:summary>
-      <enclosure url="https://raw.githubusercontent.com/Anon9789/cfb-daily-podcast/main/episodes/cfb-daily-2026-12-12.mp3" length="2143533" type="audio/mpeg"/>
-      <guid isPermaLink="false">cfb-daily-2026-12-12</guid>
-      <pubDate>Sat, 12 Dec 2026 12:10:00 GMT</pubDate>
-      <itunes:duration>268</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
