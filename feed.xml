@@ -11,7 +11,17 @@
     <itunes:category text="Sports"><itunes:category text="Football"/></itunes:category>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
-    <lastBuildDate>Sat, 26 Dec 2026 13:07:47 GMT</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 13:02:30 GMT</lastBuildDate>
+    <item>
+      <title>Dec 27: Bielema gets the mayo bath</title>
+      <description>Illinois beats UNC and Bielema gets the mayo bath, Sarkisian sounds off on Arch Manning talk, and Georgia&#x27;s Rasean Dinkins is arrested.</description>
+      <itunes:summary>Illinois beats UNC and Bielema gets the mayo bath, Sarkisian sounds off on Arch Manning talk, and Georgia&#x27;s Rasean Dinkins is arrested.</itunes:summary>
+      <enclosure url="https://raw.githubusercontent.com/Anon9789/cfb-daily-podcast/main/episodes/cfb-daily-2026-12-27.mp3" length="2300397" type="audio/mpeg"/>
+      <guid isPermaLink="false">cfb-daily-2026-12-27</guid>
+      <pubDate>Sun, 27 Dec 2026 12:10:00 GMT</pubDate>
+      <itunes:duration>288</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Dec 26: Should the Playoff move faster?</title>
       <description>Dan Orlovsky backs a faster CFP schedule, Dabo Swinney calls out tampering, and bowl crowds shrink.</description>
@@ -140,16 +150,6 @@
       <guid isPermaLink="false">cfb-daily-2026-12-14</guid>
       <pubDate>Mon, 14 Dec 2026 12:10:00 GMT</pubDate>
       <itunes:duration>322</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Dec 13: Jeremiah Smith wins the Heisman</title>
-      <description>Smith wins the Heisman, Brian Kelly to Western Michigan, Army beats Navy, and a profile of Brian Kelly.</description>
-      <itunes:summary>Smith wins the Heisman, Brian Kelly to Western Michigan, Army beats Navy, and a profile of Brian Kelly.</itunes:summary>
-      <enclosure url="https://raw.githubusercontent.com/Anon9789/cfb-daily-podcast/main/episodes/cfb-daily-2026-12-13.mp3" length="1892973" type="audio/mpeg"/>
-      <guid isPermaLink="false">cfb-daily-2026-12-13</guid>
-      <pubDate>Sun, 13 Dec 2026 12:10:00 GMT</pubDate>
-      <itunes:duration>237</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
