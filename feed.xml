@@ -11,7 +11,17 @@
     <itunes:category text="Sports"><itunes:category text="Football"/></itunes:category>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
-    <lastBuildDate>Tue, 29 Dec 2026 13:02:08 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 13:12:37 GMT</lastBuildDate>
+    <item>
+      <title>Dec 30: Wafle stays at USC</title>
+      <description>Luke Wafle reverses course and stays at USC, Kenny Minchey heads for the portal, and Darian Mensah weighs the NFL ahead of tonight&#x27;s Fiesta Bowl.</description>
+      <itunes:summary>Luke Wafle reverses course and stays at USC, Kenny Minchey heads for the portal, and Darian Mensah weighs the NFL ahead of tonight&#x27;s Fiesta Bowl.</itunes:summary>
+      <enclosure url="https://raw.githubusercontent.com/Anon9789/cfb-daily-podcast/main/episodes/cfb-daily-2026-12-30.mp3" length="2469549" type="audio/mpeg"/>
+      <guid isPermaLink="false">cfb-daily-2026-12-30</guid>
+      <pubDate>Wed, 30 Dec 2026 12:10:00 GMT</pubDate>
+      <itunes:duration>309</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Dec 29: The portal window gets five weeks</title>
       <description>The NCAA extends the transfer window to Feb. 8, a storm threatens the Rose Bowl, USC&#x27;s Luke Wafle heads for the portal, and Drew Mestemaker opts out.</description>
@@ -140,16 +150,6 @@
       <guid isPermaLink="false">cfb-daily-2026-12-17</guid>
       <pubDate>Thu, 17 Dec 2026 12:10:00 GMT</pubDate>
       <itunes:duration>287</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Dec 16: Texas Tech QB ruled ineligible</title>
-      <description>Texas Tech&#x27;s Thomas Castellanos ruled ineligible, the House passes the Protect College Sports Act, a lawsuit against Michigan, and a profile of Castellanos.</description>
-      <itunes:summary>Texas Tech&#x27;s Thomas Castellanos ruled ineligible, the House passes the Protect College Sports Act, a lawsuit against Michigan, and a profile of Castellanos.</itunes:summary>
-      <enclosure url="https://raw.githubusercontent.com/Anon9789/cfb-daily-podcast/main/episodes/cfb-daily-2026-12-16.mp3" length="2384109" type="audio/mpeg"/>
-      <guid isPermaLink="false">cfb-daily-2026-12-16</guid>
-      <pubDate>Wed, 16 Dec 2026 12:10:00 GMT</pubDate>
-      <itunes:duration>298</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
