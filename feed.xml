@@ -11,7 +11,17 @@
     <itunes:category text="Sports"><itunes:category text="Football"/></itunes:category>
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>Yes</itunes:block>
-    <lastBuildDate>Thu, 31 Dec 2026 13:00:32 GMT</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 13:02:29 GMT</lastBuildDate>
+    <item>
+      <title>Jan 1: Quarterfinal day</title>
+      <description>Three CFP quarterfinals today, eight ejected in a Texas Bowl brawl, Arch Manning sidesteps his future, and Marcel Reed heads to the portal.</description>
+      <itunes:summary>Three CFP quarterfinals today, eight ejected in a Texas Bowl brawl, Arch Manning sidesteps his future, and Marcel Reed heads to the portal.</itunes:summary>
+      <enclosure url="https://raw.githubusercontent.com/Anon9789/cfb-daily-podcast/main/episodes/cfb-daily-2027-01-01.mp3" length="2410221" type="audio/mpeg"/>
+      <guid isPermaLink="false">cfb-daily-2027-01-01</guid>
+      <pubDate>Fri, 01 Jan 2027 12:10:00 GMT</pubDate>
+      <itunes:duration>301</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Dec 31: Utah reaches the semifinals</title>
       <description>Utah beats Miami 35-18 in the Fiesta Bowl, the Rose Parade is postponed with the game still on, and Miami faces the Mensah decision.</description>
@@ -140,16 +150,6 @@
       <guid isPermaLink="false">cfb-daily-2026-12-19</guid>
       <pubDate>Sat, 19 Dec 2026 12:10:00 GMT</pubDate>
       <itunes:duration>285</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>Dec 18: Castellanos cleared to play</title>
-      <description>Castellanos wins a court order to play in the CFP, Dickert&#x27;s Michigan debut, two top QBs stay put, and Iowa&#x27;s Kirk Ferentz.</description>
-      <itunes:summary>Castellanos wins a court order to play in the CFP, Dickert&#x27;s Michigan debut, two top QBs stay put, and Iowa&#x27;s Kirk Ferentz.</itunes:summary>
-      <enclosure url="https://raw.githubusercontent.com/Anon9789/cfb-daily-podcast/main/episodes/cfb-daily-2026-12-18.mp3" length="1897389" type="audio/mpeg"/>
-      <guid isPermaLink="false">cfb-daily-2026-12-18</guid>
-      <pubDate>Fri, 18 Dec 2026 12:10:00 GMT</pubDate>
-      <itunes:duration>237</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
